@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="puzzle.css">
+<title>Sliding Puzzle</title>
+</head>
+<body>
+
+<h1>Sliding Puzzle</h1>
+<div class="timer">Time: 0s</div>
+<div class="puzzle-container"></div>
+
+<div class="button-container">
+  <button id="shuffleBtn">Shuffle</button>
+  <button id="restoreBtn">Restore Last Shuffle</button>
+  <button id="resetBtn">Reset</button>
+  <button id="solveBtn">BFSSolve</button>
+  <button id="dfsSolveBtn">DFSSolve</button>
+  <button id="ldsSolveBtn">LDSSolve</button>
+  <button id="idfsSolveBtn">IDFSSolve</button>
+</div>
+
+<h2 id="bfsTitle" style="display:none;">Search Explanation</h2>
+<div id="bfsDescription" style="display:none;"></div>
+
+<h2>Search Tree (BFS) </h2>
+<div id="tree"></div>
+<script src="puzzle.js"></script>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<audio id="moveSound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+
+<script>
+
+
+</script>
+</body>
+</html>
